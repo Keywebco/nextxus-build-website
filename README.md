@@ -11,8 +11,8 @@ The NextXus sovereign website service page. NextXus builds sovereign websites: p
 
 ## Live
 
-https://keywebco.github.io/nextxus-build-website/
+https://next-xus.net/nextxus-build-website/
 
 ---
 
-Part of the [NextXus Federation](https://keywebco.github.io).
+Part of the [NextXus Federation](https://next-xus.net/).
